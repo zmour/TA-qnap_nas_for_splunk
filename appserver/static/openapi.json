@@ -2,7 +2,7 @@
     "openapi": "3.0.0",
     "info": {
         "title": "TA-qnap_nas_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "description": "QNAP NAS Access and System Log Add-on for Splunk",
         "contact": {
             "name": "Ali Zemour",
